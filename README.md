@@ -1,8 +1,8 @@
-# 🌸 Cycle & Symptom Tracker
+# Cycle & Symptom Tracker
 
 A secure, responsive, and privacy-focused progressive web application built to monitor cycle trends and track daily biological symptoms in real time. 
 
-🚀 **[Live Demo](https://stellular-babka-ef00cb.netlify.app/)**
+**[Live Demo](https://stellular-babka-ef00cb.netlify.app/)**
 
 ---
 
@@ -24,7 +24,7 @@ A secure, responsive, and privacy-focused progressive web application built to m
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <div align="center">
   <img src="pictures/dashboard 2.png" alt="Dashboard Preview" width="600"/>
@@ -32,7 +32,7 @@ A secure, responsive, and privacy-focused progressive web application built to m
 
 ---
 
-## ⚙️ Local Development Setup
+## Local Development Setup
 
 To replicate this environment locally, clone the repository and inject your own Firebase configuration keys inside `app.js`:
 
