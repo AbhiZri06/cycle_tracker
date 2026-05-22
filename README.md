@@ -27,7 +27,7 @@ A secure, responsive, and privacy-focused progressive web application built to m
 ## Screenshots
 
 <div align="center">
-  <img src="pictures/dashboard 2.png" alt="Dashboard Preview" width="600"/>
+  <img src="pictures/dashboard.png" alt="Dashboard Preview" width="600"/>
 </div>
 
 ---
