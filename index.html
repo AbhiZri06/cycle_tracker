@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cycle & Symptom Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen" class="container">
+        <h1>Welcome to Cycle Tracker</h1>
+        <p>Please sign in to view and track your personal data securely.</p>
+        <button id="btn-login" class="btn-primary">Sign in with Google</button>
+    </div>
+
+    <div id="main-dashboard" class="container hidden">
+        <header>
+            <h2>Hello, <span id="user-name">User</span>!</h2>
+            <button id="btn-logout" class="btn-secondary">Log Out</button><br>
+        </header>
+
+        <section class="card">
+            <h3>Log Today's Data</h3>
+            <form id="tracker-form">
+                <div class="form-group">
+                    <label for="log-date">Date:</label>
+                    <input type="date" id="log-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="flow-level">Period Flow:</label>
+                    <select id="flow-level">
+                        <option value="No Flow">No Flow</option>
+                        <option value="Light">Light</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Heavy">Heavy</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mucus-quality">Cervical Mucus:</label>
+                    <select id="mucus-quality">
+                        <option value="Dry">Dry</option>
+                        <option value="Sticky">Sticky</option>
+                        <option value="Creamy">Creamy</option>
+                        <option value="Watery">Watery</option>
+                        <option value="Egg white">Egg White</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-success">Save Data</button>
+            </form>
+
+            <div style="margin-top: 30px; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                <h3>Symptom Analysis</h3>
+                
+                <div style="margin-bottom: 15px;">
+                    <button id="btn-week" style="padding: 6px 12px; margin-right: 8px; cursor: pointer; color: rgb(0, 0, 0);">1 Week</button> <br> <br>
+                    <button id="btn-month" style="padding: 6px 12px; cursor: pointer; color: rgb(0, 0, 0);">1 Month</button>
+                </div>
+                
+                <div style="position: relative; height: 250px; width: 100%;">
+                    <canvas id="analysisChart"></canvas>
+                </div>
+            </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                </section>
+
+                <section class="card">
+                    <h3>Your Tracking History</h3>
+                    <div id="history-list">
+                        <p>Loading records...</p>
+                    </div>
+                </section>
+            </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
