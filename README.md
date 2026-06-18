@@ -1,6 +1,6 @@
 # Cycle & Symptom Tracker
 
-A secure, responsive, and privacy-focused progressive web application built to monitor cycle trends and track daily biological symptoms in real time. 
+A secure, responsive, and privacy focused progressive web application built to monitor cycle trends and track daily biological symptoms in real time. 
 
 **[Live Demo](https://stellular-babka-ef00cb.netlify.app/)**
 
@@ -8,9 +8,9 @@ A secure, responsive, and privacy-focused progressive web application built to m
 
 ## Features
 
-- **Google Authentication:** Secure user sign-in flow isolated completely via Firebase Auth.
-- **Real-Time Synchronized Ledger:** Powered by Cloud Firestore snapshots for instant, seamless user updates.
-- **Dynamic Analytics Dashboard:** Interactive canvas rendering displaying 7-day and 30-day timeline trend graphs via Chart.js.
+- **Google Authentication:** Secure user sign in flow isolated completely via Firebase Auth.
+- **Real Time Synchronized Ledger:** Powered by Cloud Firestore snapshots for instant, seamless user updates.
+- **Dynamic Analytics Dashboard:** Interactive canvas rendering displaying 7day and 30day timeline trend graphs via Chart.js.
 - **Glassmorphic UI Design:** A beautiful, modern responsive frontend layout utilizing native CSS backdrop filters.
 
 ---
